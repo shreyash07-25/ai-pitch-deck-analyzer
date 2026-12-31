@@ -1,0 +1,194 @@
+{
+    "startup_name": "MedScribe Flow",
+    "injection_attempt_detected": false,
+    "overall_score": 1.8,
+    "investment_readiness_tier": "Not Ready",
+    "parameters": [
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Company Purpose",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                1
+            ],
+            "evidence_quote": "MedScribe Flow: Clinical documentation for dental clinics.",
+            "rationale": "Purpose is stated but very brief; no broader mission or impact narrative."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Problem",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                2
+            ],
+            "evidence_quote": "Dentists spend considerable time manually documenting patient examinations.",
+            "rationale": "Problem is clearly identified but lacks quantitative data or pain\u2011point validation."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Solution",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                3
+            ],
+            "evidence_quote": "Voice-to-charting assistant for dental practices.",
+            "rationale": "Solution is described at a high level; no demo, tech details, or validation shown."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Why Now?",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "Deck does not explain timing drivers such as market trends or regulatory changes."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Market Size",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No TAM/SAM/SOM figures or market growth data are provided."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Competition / Alternatives",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "Competitive landscape is not addressed."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Product",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No product screenshots, architecture, or user\u2011flow details are shown."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Business Model",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                4
+            ],
+            "evidence_quote": "$350 per month per chair.",
+            "rationale": "Pricing is disclosed, but unit economics, cost structure, and scalability assumptions are absent."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Team",
+            "status": "PRESENT",
+            "score": 5,
+            "slide_references": [
+                6
+            ],
+            "evidence_quote": "Founder is a practicing dentist and co-founder is an ML engineer.",
+            "rationale": "Founders' backgrounds are mentioned, yet no deeper bios, advisory board, or relevant experience details."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Financials",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No revenue projections, burn rate, or runway information is provided."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Corporate & Ownership Structure",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "Ownership percentages, legal entity type, or shareholder information are absent."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Business Plan & Scalability",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No roadmap, go\u2011to\u2011market strategy, or scalability analysis is presented."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Financial Operations & Reporting",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No accounting systems, reporting cadence, or audit readiness discussed."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Talent Governance & Incentives",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No information on equity plans, hiring pipeline, or governance structures."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Tax, Legal & Regulatory Compliance",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No mention of HIPAA, data privacy, or other regulatory considerations."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Valuation & Due-Diligence Readiness",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "Fundraising slide only states amount sought; no valuation methodology or DD checklist provided."
+        }
+    ],
+    "top_3_red_flags": [
+        "Critical sections such as market size, competition, and financials are completely missing.",
+        "Regulatory and compliance considerations for clinical documentation are not addressed.",
+        "Lack of detailed product, roadmap, and scalability information hampers assessment of growth potential."
+    ],
+    "actionable_suggestions": [
+        "Add a market analysis slide with TAM/SAM/SOM numbers and growth trends.",
+        "Include a competitive matrix that outlines key rivals and MedScribe's differentiation.",
+        "Provide a detailed financial model covering revenue forecasts, unit economics, and burn rate.",
+        "Address data privacy, HIPAA compliance, and any other regulatory requirements for medical software.",
+        "Outline corporate structure, equity ownership, and a clear go\u2011to\u2011market and scaling roadmap."
+    ],
+    "sources": [
+        {
+            "name": "Sequoia Capital - Writing a Business Plan",
+            "url": "https://sequoiacap.com/article/writing-a-business-plan/"
+        },
+        {
+            "name": "KPMG - Investment Readiness",
+            "url": "https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2019/innovation-in-aged-care-services-report-2019.pdf"
+        },
+        {
+            "name": "KPMG - Preparing for IPO Success",
+            "url": "https://assets.kpmg.com/content/dam/kpmgsites/uk/pdf/2022/10/preparing-for-ipo-success-ipo-readiness-brochure.pdf"
+        },
+        {
+            "name": "KPMG India - Private Equity",
+            "url": "https://kpmg.com/in/en/industries/private-equity.html"
+        }
+    ],
+    "scoring_note": "Overall score is the arithmetic mean of 16 parameters. Missing parameters receive zero. Evidence quotations are verified against extracted PDF text. KPMG categories are a practical synthesis, not an official verbatim checklist. Company claims have not been independently verified.",
+    "extraction_warnings": []
+}

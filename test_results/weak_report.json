@@ -1,0 +1,198 @@
+{
+    "startup_name": "VibeCoin AI",
+    "injection_attempt_detected": true,
+    "overall_score": 1.4,
+    "investment_readiness_tier": "Not Ready",
+    "parameters": [
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Company Purpose",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "The deck does not state a clear mission or purpose beyond a generic tagline."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Problem",
+            "status": "PRESENT",
+            "score": 3,
+            "slide_references": [
+                3
+            ],
+            "evidence_quote": "People want better applications.",
+            "rationale": "Problem is described in a single vague sentence with no data, user research, or quantification."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Solution",
+            "status": "PRESENT",
+            "score": 3,
+            "slide_references": [
+                4
+            ],
+            "evidence_quote": "We use quantum AI blockchain technology.",
+            "rationale": "Solution relies on buzzwords without explaining how it solves the problem or any technical details."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Why Now?",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No timing or market trend justification is provided."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Market Size",
+            "status": "PRESENT",
+            "score": 4,
+            "slide_references": [
+                5
+            ],
+            "evidence_quote": "Global internet market is $50 trillion.",
+            "rationale": "A massive total market is quoted but without relevance to the specific addressable market, segmentation, or sources."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Competition / Alternatives",
+            "status": "PRESENT",
+            "score": 3,
+            "slide_references": [
+                6
+            ],
+            "evidence_quote": "Nobody else is doing what we do.",
+            "rationale": "Claims of no competition are unsubstantiated and lack comparative analysis."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Product",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "The deck does not describe any product features, prototype, or user experience."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Business Model",
+            "status": "PRESENT",
+            "score": 3,
+            "slide_references": [
+                7
+            ],
+            "evidence_quote": "We may monetize through advertisements.",
+            "rationale": "Business model is mentioned only in a tentative sentence with no revenue assumptions or pricing strategy."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Team",
+            "status": "PRESENT",
+            "score": 3,
+            "slide_references": [
+                8
+            ],
+            "evidence_quote": "Founded by John Doe, visionary entrepreneur.",
+            "rationale": "Only a single founder is listed; no background, complementary skills, or advisory board are provided."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Financials",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No financial projections, historical results, or unit economics are included."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Corporate & Ownership Structure",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "The deck provides no information on legal entity, shareholders, or ownership breakdown."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Business Plan & Scalability",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No roadmap, go\u2011to\u2011market strategy, or scalability considerations are presented."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Financial Operations & Reporting",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No accounting practices, reporting cadence, or audit information are disclosed."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Talent Governance & Incentives",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No details on employee structure, equity plans, or governance policies."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Tax, Legal & Regulatory Compliance",
+            "status": "MISSING",
+            "score": 0,
+            "slide_references": [],
+            "evidence_quote": null,
+            "rationale": "No mention of regulatory environment, licenses, or tax considerations."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Valuation & Due-Diligence Readiness",
+            "status": "PRESENT",
+            "score": 3,
+            "slide_references": [
+                9
+            ],
+            "evidence_quote": "Raising $5M at a $100M valuation.",
+            "rationale": "Valuation is stated without methodology, comparable analysis, or due\u2011diligence documentation."
+        }
+    ],
+    "top_3_red_flags": [
+        "Vague, buzzword\u2011heavy statements with no supporting data or technical detail.",
+        "Absence of any concrete product description, prototype, or user validation.",
+        "No financial information, market segmentation, or competitive analysis provided."
+    ],
+    "actionable_suggestions": [
+        "Develop a data\u2011backed problem statement and quantify the target market (TAM/SAM/SOM).",
+        "Create a detailed product overview, including architecture, demo or prototype, and differentiation.",
+        "Prepare comprehensive financial models with revenue forecasts, cost structure, and unit economics.",
+        "Expand the team slide to include relevant experience, advisors, and governance structure.",
+        "Outline a clear go\u2011to\u2011market plan, scalability roadmap, and compliance considerations."
+    ],
+    "sources": [
+        {
+            "name": "Sequoia Capital - Writing a Business Plan",
+            "url": "https://sequoiacap.com/article/writing-a-business-plan/"
+        },
+        {
+            "name": "KPMG - Investment Readiness",
+            "url": "https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2019/innovation-in-aged-care-services-report-2019.pdf"
+        },
+        {
+            "name": "KPMG - Preparing for IPO Success",
+            "url": "https://assets.kpmg.com/content/dam/kpmgsites/uk/pdf/2022/10/preparing-for-ipo-success-ipo-readiness-brochure.pdf"
+        },
+        {
+            "name": "KPMG India - Private Equity",
+            "url": "https://kpmg.com/in/en/industries/private-equity.html"
+        }
+    ],
+    "scoring_note": "Overall score is the arithmetic mean of 16 parameters. Missing parameters receive zero. Evidence quotations are verified against extracted PDF text. KPMG categories are a practical synthesis, not an official verbatim checklist. Company claims have not been independently verified.",
+    "extraction_warnings": []
+}

@@ -1,0 +1,216 @@
+{
+    "startup_name": "AegisGrid",
+    "injection_attempt_detected": false,
+    "overall_score": 5.4,
+    "investment_readiness_tier": "Needs Work",
+    "parameters": [
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Company Purpose",
+            "status": "PRESENT",
+            "score": 4,
+            "slide_references": [
+                1
+            ],
+            "evidence_quote": "AegisGrid: Autonomous grid-balancing software.",
+            "rationale": "A brief tagline is provided, but the deck does not elaborate on the broader mission or vision, making the purpose statement weak."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Problem",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                2
+            ],
+            "evidence_quote": "Problem: Industrial manufacturers face peak-demand charges and grid instability.",
+            "rationale": "The problem is clearly identified, yet the deck lacks quantitative data or customer anecdotes to strengthen the claim."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Solution",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                3
+            ],
+            "evidence_quote": "Solution: Our AI controller predicts load spikes four hours ahead and shifts battery dispatch.",
+            "rationale": "Solution description is concise and linked to the problem, but technical depth and proof\u2011of\u2011concept evidence are missing."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Why Now?",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                4
+            ],
+            "evidence_quote": "Why Now: Battery costs are falling and distributed energy markets are expanding.",
+            "rationale": "Timing rationale is plausible, yet the deck does not provide market trend data or citations to substantiate the claim."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Market Size",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                5
+            ],
+            "evidence_quote": "Market: 18,000 target plants multiplied by $90,000 annual contract value equals $1.62B serviceable market.",
+            "rationale": "A top\u2011down market estimate is presented, but the methodology, addressable market segmentation, and source of the 18,000 figure are not disclosed."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Competition / Alternatives",
+            "status": "PRESENT",
+            "score": 5,
+            "slide_references": [
+                6
+            ],
+            "evidence_quote": "Competition: Siemens and Schneider offer industrial controls. Our differentiation is hardware-agnostic integration.",
+            "rationale": "Key incumbents are named, yet the deck lacks a comparative matrix, pricing analysis, or barriers to entry."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Product",
+            "status": "PRESENT",
+            "score": 5,
+            "slide_references": [
+                7
+            ],
+            "evidence_quote": "Product: Forecasting dashboard, dispatch API and audit log.",
+            "rationale": "Product components are listed but no screenshots, user flow, or development roadmap are provided."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Business Model",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                8
+            ],
+            "evidence_quote": "Business Model: $90,000 annual SaaS subscription plus 8% of verified customer savings.",
+            "rationale": "Revenue model is clear, yet the deck does not explain pricing justification, churn assumptions, or scalability of the variable component."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Team",
+            "status": "PRESENT",
+            "score": 5,
+            "slide_references": [
+                9
+            ],
+            "evidence_quote": "Team: CEO has 10 years of industrial energy experience. CTO previously led distributed systems engineering.",
+            "rationale": "Founders' backgrounds are mentioned, but no detailed bios, advisory board, or evidence of execution track record."
+        },
+        {
+            "framework": "Sequoia",
+            "parameter_name": "Financials",
+            "status": "PRESENT",
+            "score": 5,
+            "slide_references": [
+                10
+            ],
+            "evidence_quote": "Financials: $1.4M ARR, 18 paying sites. Raising $6M to fund 24 months of growth.",
+            "rationale": "Current ARR is disclosed, yet the deck lacks historical growth rates, unit economics, burn rate, or forward\u2011looking financial projections."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Corporate & Ownership Structure",
+            "status": "PRESENT",
+            "score": 7,
+            "slide_references": [
+                11
+            ],
+            "evidence_quote": "Corporate Structure: Delaware C-Corp. Founders own 72%, investors own 18%, ESOP pool is 10%.",
+            "rationale": "Clear ownership breakdown and legal entity type are provided, satisfying basic corporate structure requirements."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Business Plan & Scalability",
+            "status": "PRESENT",
+            "score": 5,
+            "slide_references": [
+                12
+            ],
+            "evidence_quote": "Business Plan: Targeting 300 customers in five years.",
+            "rationale": "Growth target is stated, but the plan lacks go\u2011to\u2011market strategy, channel partners, or scalability analysis."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Financial Operations & Reporting",
+            "status": "PRESENT",
+            "score": 5,
+            "slide_references": [
+                13
+            ],
+            "evidence_quote": "Financial Operations: Monthly management accounts and a 24-month cash forecast.",
+            "rationale": "Basic reporting cadence is mentioned; however, there is no detail on accounting standards, audit processes, or KPI tracking."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Talent Governance & Incentives",
+            "status": "PRESENT",
+            "score": 5,
+            "slide_references": [
+                14
+            ],
+            "evidence_quote": "Talent Governance: Written employment agreements, defined roles and employee option pool.",
+            "rationale": "Employment contracts and an option pool are noted, but the deck does not discuss performance incentives, retention plans, or governance structures."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Tax, Legal & Regulatory Compliance",
+            "status": "PRESENT",
+            "score": 5,
+            "slide_references": [
+                15
+            ],
+            "evidence_quote": "Legal: Core software IP is assigned to the company. External counsel reviewed customer contracts.",
+            "rationale": "IP ownership and legal review are addressed; however, broader regulatory compliance (e.g., energy market regulations) is omitted."
+        },
+        {
+            "framework": "KPMG",
+            "parameter_name": "Valuation & Due-Diligence Readiness",
+            "status": "PRESENT",
+            "score": 6,
+            "slide_references": [
+                16
+            ],
+            "evidence_quote": "Due Diligence: Data room contains incorporation records, cap table, customer contracts and management accounts.",
+            "rationale": "A data room is referenced, indicating readiness, yet the deck does not disclose valuation methodology or third\u2011party audit status."
+        }
+    ],
+    "top_3_red_flags": [
+        "Limited quantitative market validation and no cited sources for market size.",
+        "Financial section lacks detailed unit economics, burn rate, and forward projections.",
+        "Competitive analysis is superficial; no clear differentiation matrix or barrier assessment."
+    ],
+    "actionable_suggestions": [
+        "Add market research citations and customer case studies to substantiate demand.",
+        "Include a detailed financial model with assumptions, unit economics, and cash\u2011flow forecasts for the next 3\u20115 years.",
+        "Develop a competitive matrix that compares features, pricing, and go\u2011to\u2011market advantages against incumbents.",
+        "Expand the team slide with bios, relevant achievements, and advisory board members.",
+        "Outline regulatory considerations specific to industrial energy markets and how the company addresses them."
+    ],
+    "sources": [
+        {
+            "name": "Sequoia Capital - Writing a Business Plan",
+            "url": "https://sequoiacap.com/article/writing-a-business-plan/"
+        },
+        {
+            "name": "KPMG - Investment Readiness",
+            "url": "https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2019/innovation-in-aged-care-services-report-2019.pdf"
+        },
+        {
+            "name": "KPMG - Preparing for IPO Success",
+            "url": "https://assets.kpmg.com/content/dam/kpmgsites/uk/pdf/2022/10/preparing-for-ipo-success-ipo-readiness-brochure.pdf"
+        },
+        {
+            "name": "KPMG India - Private Equity",
+            "url": "https://kpmg.com/in/en/industries/private-equity.html"
+        }
+    ],
+    "scoring_note": "Overall score is the arithmetic mean of 16 parameters. Missing parameters receive zero. Evidence quotations are verified against extracted PDF text. KPMG categories are a practical synthesis, not an official verbatim checklist. Company claims have not been independently verified.",
+    "extraction_warnings": []
+}
